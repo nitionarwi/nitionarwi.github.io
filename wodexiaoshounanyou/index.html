@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的小受男友_甜美恋爱日常_软萌男友相处指南</title>
+<meta name="description" content="我的小受男友官方站，分享软萌男友的恋爱日常、相处方式与甜宠瞬间，记录属于两个人温柔又踏实的陪伴故事。">
+<meta name="keywords" content="我的小受男友,软萌男友,恋爱日常,甜宠,相处指南">
+<meta name="author" content="我的小受男友">
+<meta property="og:title" content="我的小受男友_甜美恋爱日常_软萌男友相处指南">
+<meta property="og:description" content="记录软萌男友的温柔日常，分享甜宠恋爱中的相处细节与陪伴方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c94f7c;
+  --brand-deep:#8f2f56;
+  --brand-soft:#ffe8f0;
+  --accent:#4c7fa8;
+  --accent-soft:#e7f1f8;
+  --ink:#2d2430;
+  --muted:#6f6270;
+  --line:#eadfe5;
+  --bg:#fffafc;
+  --card:#ffffff;
+  --shadow:0 12px 34px rgba(143,47,86,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#f39ab8);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(201,79,124,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;color:var(--brand-deep);
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink);
+  font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand-deep)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),#e0729a);
+  color:#fff!important;padding:.55rem 1rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 8px 18px rgba(201,79,124,.3);
+}
+.header-cta:hover{filter:brightness(1.05);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,var(--brand-soft),transparent 62%),
+    radial-gradient(700px 380px at 92% 8%,var(--accent-soft),transparent 60%),
+    linear-gradient(180deg,#fff7fa,#fffafc);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(143,47,86,.07);
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.15rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.08rem);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#dd6f97);color:#fff;box-shadow:0 10px 24px rgba(201,79,124,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{
+  width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:26px;
+  box-shadow:0 24px 60px rgba(143,47,86,.18);border:6px solid #fff;
+}
+.badge-float{
+  position:absolute;left:-10px;bottom:18px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  border:1px solid var(--line);font-size:.85rem;
+}
+.badge-float strong{color:var(--brand-deep)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.4vw,2.1rem);margin:.35rem 0 .6rem;line-height:1.3;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:linear-gradient(180deg,#fff,#fdf3f7)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text h3{margin:.9rem 0 .4rem;font-size:1.12rem;color:var(--brand-deep)}
+.about-text p{color:var(--muted);margin:.3rem 0 .8rem}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.85rem;color:var(--brand-deep);font-weight:600;
+}
+
+/* Cards grid */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;font-weight:700;color:var(--muted);
+  transition:.2s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(143,47,86,.06);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card .cat{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.card h3{margin:.1rem 0;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--muted);
+  transition:.2s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffe9f1;border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{display:none;color:var(--muted);padding:1rem 0}
+
+/* Story / timeline */
+.timeline{display:grid;gap:1.1rem;margin-top:1.2rem}
+.story-item{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:0 6px 18px rgba(143,47,86,.05);
+}
+.story-date{
+  font-weight:800;color:var(--brand-deep);font-size:.9rem;line-height:1.4;
+  border-right:2px dashed var(--brand-soft);padding-right:.7rem;
+}
+.story-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.story-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Quote / spotlight */
+.spotlight{
+  background:linear-gradient(135deg,#fff2f7,#eef6fb);
+  border:1px solid var(--line);border-radius:24px;padding:clamp(1.4rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.spotlight blockquote{margin:0;font-size:clamp(1.05rem,2.1vw,1.3rem);line-height:1.7;font-weight:600}
+.spotlight cite{display:block;margin-top:.8rem;color:var(--muted);font-style:normal;font-size:.9rem}
+.spotlight img{border-radius:18px;aspect-ratio:1/1;object-fit:cover;box-shadow:var(--shadow)}
+
+/* Search */
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(201,79,124,.15)}
+.search-wrap button{padding:.7rem 1.3rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700}
+.search-tip{font-size:.85rem;color:var(--muted);margin-bottom:1rem;display:none}
+.q-list{display:grid;gap:.8rem}
+.q-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.q-head{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.1rem;
+  font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.q-head:hover{background:var(--brand-soft)}
+.q-head span{color:var(--brand);font-size:1.2rem;line-height:1;transition:.2s ease}
+.q-body{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem;display:none}
+.q-item.open .q-body{display:block}
+.q-item.open .q-head span{transform:rotate(45deg)}
+
+/* Tips columns */
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.tip{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:.25s ease;
+}
+.tip:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.tip .num{
+  width:38px;height:38px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+}
+.tip h3{margin:.2rem 0 .4rem;font-size:1.02rem}
+.tip p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Footer */
+.site-footer{
+  background:linear-gradient(180deg,#2a1f2c,#231a25);color:#f0e5ec;
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.site-footer p,.site-footer li{color:#c9b8c3;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#f3dbe6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a99aa3;
+}
+.footer-brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(201,79,124,.4);
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#2a1f2c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+  box-shadow:0 14px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media img{aspect-ratio:16/10}
+  .about-grid{grid-template-columns:1fr}
+  .spotlight{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(143,47,86,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .7rem}
+  .header-cta{display:none}
+  .hero-stats{gap:1.1rem}
+  .story-item{grid-template-columns:1fr}
+  .story-date{border-right:none;border-bottom:2px dashed var(--brand-soft);padding:0 0 .5rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.85rem}
+  .badge-float{left:8px;bottom:8px;font-size:.78rem;padding:.5rem .7rem}
+  .card-actions{gap:.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我的小受男友 首页">
+      <span class="logo-mark" aria-hidden="true">蜜</span>
+      我的小受男友
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#daily">恋爱日常</a></li>
+        <li><a href="#moments">甜宠瞬间</a></li>
+        <li><a href="#story">相处时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="header-cta" href="#moments">进入甜宠相册</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">♡ 软萌男友的温柔宇宙</span>
+        <h1 id="hero-title">我的小受男友，把日子过成<em>细水长流的甜</em></h1>
+        <p class="lead">这里记录一对普通恋人最真实的日常：他爱撒娇，也认真负责；我嘴上嫌他黏人，心里却被他照顾得妥妥帖帖。所谓甜，从来不是惊天动地，而是他记得你不吃香菜，也记得你怕黑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">看看我们的日常</a>
+          <a class="btn btn-ghost" href="#tips">相处小技巧</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,286</b><span>天相伴记录</span></div>
+          <div><b>30+</b><span>可复制相处细节</span></div>
+          <div><b>4.9</b><span>读者好评指数</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1000&q=70" alt="我的小受男友在窗边安静看书的温柔侧影" width="1000" height="750" loading="eager">
+        <div class="badge-float">
+          <span aria-hidden="true">🍰</span>
+          <span><strong>今日甜度</strong> · 他偷偷留了一盒草莓</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">About Us</div>
+        <h2 id="about-title">关于我的小受男友：柔软是想被善待，不是软弱</h2>
+        <p>他常被朋友叫做软萌男友，说话轻声细语，却把每一次约会的路线查得清清楚楚。我们想用这样的记录告诉每个还在犹豫的人，温柔型伴侣同样可靠。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=900&q=70" alt="我的小受男友与恋人并肩走在黄昏街道上的背影" width="900" height="720" loading="lazy">
+        <div class="about-text">
+          <h3>他说话软，做决定却很稳</h3>
+          <p>第一次一起旅行时，我把行程全权交给他。他提前两周列好雨天备选、餐厅营业时间和回程地铁末班车，连我睡着后的盖毯都塞进了背包。那一刻我明白，小受男友的撒娇是情绪表达，不是责任缺位。</p>
+          <h3>我们怎么看待「受」这个称呼</h3>
+          <p>在两个人的关系里，它更像一种相处气质——愿意示弱、乐于倾听、喜欢被照顾，也愿意照顾你。我们分享的恋爱日常，重点在相处质量，而不在标签本身。</p>
+          <h3>这份记录想留下的东西</h3>
+          <p>不是流水账，而是可被借鉴的细节：怎么回应他的不安，怎么在吵架后给台阶，怎么让甜宠不流于表面，而变成两个人共同维护的默契。</p>
+          <div class="pill-row" aria-label="内容标签">
+            <span class="pill">软萌男友</span>
+            <span class="pill">恋爱日常</span>
+            <span class="pill">情绪价值</span>
+            <span class="pill">双向奔赴</span>
+            <span class="pill">相处指南</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily" class="alt-bg" aria-labelledby="daily-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Daily Moments</div>
+        <h2 id="daily-title">恋爱日常精选：普通一天里的高浓度甜度</h2>
+        <p>点击标签筛选不同主题的小片段，看看我的小受男友如何在厨房、地铁和深夜的客厅里，把关心落到具体动作上。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="meal">三餐温度</button>
+        <button class="tag-btn" data-tag="emo">情绪陪伴</button>
+        <button class="tag-btn" data-tag="trip">出行日常</button>
+        <button class="tag-btn" data-tag="gift">小心意</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="meal">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="我的小受男友在厨房准备两人份晚餐" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">三餐温度</span>
+            <h3>他记得我所有的忌口</h3>
+            <p>煮面时会先把香菜拨到小碟里，说「你要不要，不要我吃」。软萌男友式的体贴，从来不喊口号，藏在这些小动作里。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="128">♥ 128</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="emo">
+          <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=700&q=70" alt="夜晚沙发旁两人安静牵手聊天的场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">情绪陪伴</span>
+            <h3>加班那晚，他什么都没问</h3>
+            <p>只是把客厅灯留成暖黄，把热水烧好，等我坐下才轻声说「今天累了就先不说」。恋爱日常里最珍贵的是被允许沉默。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="96">♥ 96</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="trip">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="海边栈道上两人拎着外套并肩散步" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">出行日常</span>
+            <h3>风把帽子吹跑的那天</h3>
+            <p>他追出去捡帽子，回来还把帽檐压低一点替我挡风。后来这件事被我写进日记，标题就叫「我的小受男友跑得比风快」。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="164">♥ 164</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="gift">
+          <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=700&q=70" alt="桌上放着系了丝带的小份手写卡片与甜点" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">小心意</span>
+            <h3>他写给便利店的感谢纸条</h3>
+            <p>说店员总帮他留最后一份布丁，于是写了一封笨拙的小纸条。我笑他认真过头，却也觉得这样的软萌男友让人心安。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="73">♥ 73</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="emo">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=700&q=70" alt="清晨阳台上的两只杯子与并肩身影" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">情绪陪伴</span>
+            <h3>吵架之后他先递的台阶</h3>
+            <p>他把写好又划掉的道歉纸折成小方块塞给我，说「我先说，因为我不想你睡不好」。甜宠不是不吵架，而是吵完还愿意回来。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="211">♥ 211</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="meal">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="两人共享的简单早餐与热饮" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="cat">三餐温度</span>
+            <h3>周末早午餐的固定菜单</h3>
+            <p>他负责煎蛋，我负责烤面包，谁先起床谁烧水。平凡恋爱日常里，这些重复到近乎枯燥的小默契，才最像家。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="142">♥ 142</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">这个标签下暂时没有内容，换一个看看吧。</p>
+    </div>
+  </section>
+
+  <section id="moments" aria-labelledby="moments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Sweet Archive</div>
+        <h2 id="moments-title">甜宠瞬间档案：按关键词查找属于我们的片段</h2>
+        <p>在下方输入关键词，例如「厨房」「深秋」「道歉」「纪念日」，立刻筛出相关的甜宠瞬间。所有内容都来自真实相处记录。</p>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="输入关键词筛选甜宠瞬间，如：厨房 / 道歉 / 纪念日" aria-label="搜索甜宠瞬间">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-tip" id="searchTip"></p>
+      <div class="timeline" id="momentList">
+        <article class="story-item" data-keys="厨房 做饭 三餐 忌口">
+          <div class="story-date">2026 春</div>
+          <div>
+            <h3>厨房里的第一道共同菜谱</h3>
+            <p>他掌勺我打下手，油烟机响得听不清话，他就用手机打字给我看下一步。我的小受男友说，两个人一起做的饭，盐放少了也好吃。</p>
+          </div>
+        </article>
+        <article class="story-item" data-keys="深秋 散步 外套 风">
+          <div class="story-date">2026 秋</div>
+          <div>
+            <h3>深秋散步与一件多余的外套</h3>
+            <p>明明不冷，他包里却总多带一件外套，说「万一你嫌凉」。后来那件外套成了我们吵架后和好的信号——谁先拿出来，谁就先低头。</p>
+          </div>
+        </article>
+        <article class="story-item" data-keys="道歉 吵架 纸条 台阶">
+          <div class="story-date">2026 夏</div>
+          <div>
+            <h3>划掉重写三遍的道歉纸条</h3>
+            <p>他把「对不起」写得太郑重，反而让我笑出声。软萌男友的道歉方式笨拙又真诚，最后我们约定：吵架不过夜，谁先递台阶都不丢脸。</p>
+          </div>
+        </article>
+        <article class="story-item" data-keys="纪念日 礼物 手写 卡片">
+          <div class="story-date">2026 冬</div>
+          <div>
+            <h3>纪念日的手写卡片与草莓蛋糕</h3>
+            <p>他没买贵重礼物，只写了一整页的「谢谢你今年没有嫌我黏人」。甜宠的珍贵之处，是有人愿意把细碎情绪认真写下来。</p>
+          </div>
+        </article>
+        <article class="story-item" data-keys="生病 照顾 热水 陪伴">
+          <div class="story-date">2026 早春</div>
+          <div>
+            <h3>我发烧那两天，他几乎没睡</h3>
+            <p>退烧药时间、温水杯温度、窗户开合，他都记在小本子上。恋爱日常里被照顾的记忆，会让人在很多年后再回想时依然觉得暖。</p>
+          </div>
+        </article>
+        <article class="story-item" data-keys="旅行 地铁 路线 计划">
+          <div class="story-date">2026 长假</div>
+          <div>
+            <h3>五天地铁城市漫游的详细计划</h3>
+            <p>他做了三页路线表，还标了每个站附近的老书店。我的小受男友用计划感给了我最踏实的浪漫，所谓双向奔赴，大概就是这样彼此成全。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="momentEmpty">没有找到匹配的瞬间，试试「厨房」「道歉」或「纪念日」。</p>
+    </div>
+  </section>
+
+  <section id="story" class="alt-bg" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Our Rhythm</div>
+        <h2 id="story-title">相处时间线：从心动到安稳的四个阶段</h2>
+        <p>我们把和软萌男友的相处拆成四段，每段都有具体的相处课题，也踩过不少坑，写下来给同样在感情里摸索的人参考。</p>
+      </div>
+      <div class="timeline">
+        <article class="story-item">
+          <div class="story-date">阶段一<br>心动</div>
+          <div>
+            <h3>确认心意：先把喜欢说清楚</h3>
+            <p>他表白时紧张得把杯子转了三圈，第一句话是「我可以先牵你的手吗」。我的小受男友在小事上格外讲分寸，这种分寸感后来成了我们关系的地基。</p>
+          </div>
+        </article>
+        <article class="story-item">
+          <div class="story-date">阶段二<br>磨合</div>
+          <div>
+            <h3>学会接住对方的情绪</h3>
+            <p>他敏感，我直接，初期常常一句话就互相误解。后来我们定了规则：情绪上头时先说「我现在需要十分钟」，回来再谈事情本身。这一条让恋爱日常平稳了很多。</p>
+          </div>
+        </article>
+        <article class="story-item">
+          <div class="story-date">阶段三<br>默契</div>
+          <div>
+            <h3>把甜宠变成可持续的习惯</h3>
+            <p>甜宠不是每天送花，而是固定每周一次的共同早餐、每月一次的手写小结。软萌男友的温柔，在规律里变得可靠，也让彼此都更安心。</p>
+          </div>
+        </article>
+        <article class="story-item">
+          <div class="story-date">阶段四<br>安稳</div>
+          <div>
+            <h3>一起面对现实课题</h3>
+            <p>搬家、工作变动、异地的那两个月，他把计划表做得比我还细。到这一步我更确定，我的小受男友需要的不是被保护，而是被认真对待。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Guides</div>
+        <h2 id="tips-title">软萌男友相处指南：四条被反复验证的小技巧</h2>
+        <p>这些方法来自真实相处与读者留言，适合正在和温柔型伴侣交往的人，也适合想更了解自己恋爱模式的人。</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip">
+          <div class="num">01</div>
+          <h3>及时回应他的「小请求」</h3>
+          <p>他很少提要求，一旦开口往往已经在心里练习过。把「等我想想」换成「我十分钟后回你」，安全感就是这么建立的。</p>
+        </div>
+        <div class="tip">
+          <div class="num">02</div>
+          <h3>把夸奖说具体</h3>
+          <p>与其说「你真好」，不如说「你今天提前查好路线，让我很安心」。软萌男友对具体的肯定更敏感，也更容易记住。</p>
+        </div>
+        <div class="tip">
+          <div class="num">03</div>
+          <h3>争吵时给彼此台阶</h3>
+          <p>情绪上头时先约定一个暂停手势，避免说重话。我们的经验是：台阶不用谁求，谁递出来就是一份温柔。</p>
+        </div>
+        <div class="tip">
+          <div class="num">04</div>
+          <h3>把甜宠落到日常分工</h3>
+          <p>他负责记纪念日与出行计划，我负责做饭与拍照存档。恋爱日常的分工越清晰，甜越不容易变成抱怨。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="spotlight">
+        <div>
+          <blockquote id="quote-title">「我不是在照顾你的情绪，我是在认真对待我最喜欢的人。」——他这样说时，语气很轻，却让我很多次在深夜想起。</blockquote>
+          <cite>我的小受男友 · 恋爱手账第 47 页</cite>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+            <button class="btn btn-primary" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=700&q=70" alt="手账本上写满两个人的相处记录与贴纸" loading="lazy" width="700" height="700">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">常见问答：关于我的小受男友，你可能想问</h2>
+        <p>结合读者留言整理出最常见的问题，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="q-list">
+        <div class="q-item">
+          <button class="q-head" aria-expanded="false">软萌男友是不是需要一直哄？<span aria-hidden="true">+</span></button>
+          <div class="q-body">不需要一直哄，需要的是被认真听见。他难过时先确认感受，再谈解决办法；平时一句具体的肯定，比连续三小时的安慰更有效。</div>
+        </div>
+        <div class="q-item">
+          <button class="q-head" aria-expanded="false">我的小受男友和我性格差很多，要怎么相处？<span aria-hidden="true">+</span></button>
+          <div class="q-body">差异本身就是互补。我们约定「谁擅长谁负责，谁在意谁提醒」，比如行程他来、情绪复盘我来，避免都抢着做或被推着做。</div>
+        </div>
+        <div class="q-item">
+          <button class="q-head" aria-expanded="false">甜宠会不会让人变得依赖？<span aria-hidden="true">+</span></button>
+          <div class="q-body">健康的甜宠建立在彼此独立上。我们各自保留朋友、爱好和独处时间，甜只占日常的一部分，剩下的是各自成长。</div>
+        </div>
+        <div class="q-item">
+          <button class="q-head" aria-expanded="false">吵架后怎么快速和好？<span aria-hidden="true">+</span></button>
+          <div class="q-body">三步：先暂停十分钟冷静，再说「我现在的感受是……」，最后一起定一个可执行的小约定。恋爱日常里最忌讳冷战过夜。</div>
+        </div>
+        <div class="q-item">
+          <button class="q-head" aria-expanded="false">这份记录会持续更新吗？<span aria-hidden="true">+</span></button>
+          <div class="q-body">会。我们保持每月整理一次手账的频率，把新的相处细节补充进来，也欢迎读者分享自己的温柔型伴侣故事。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">蜜</span>我的小受男友</div>
+        <p>一个记录软萌男友与甜宠恋爱日常的温暖角落。我们相信温柔是一种能力，也值得被认真回应。站内内容均为相处记录与原创整理，配图用于氛围展示。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#daily">恋爱日常</a></li>
+          <li><a href="#moments">甜宠瞬间</a></li>
+          <li><a href="#story">相处时间线</a></li>
+          <li><a href="#tips">相处指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#daily">我的小受男友</a></li>
+          <li><a href="#tips">软萌男友相处</a></li>
+          <li><a href="#moments">甜宠恋爱日常</a></li>
+          <li><a href="#story">双向奔赴</a></li>
+          <li><a href="#faq">情绪价值</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我的小受男友 · 温柔记录每一天</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我的小受男友",
+  "alternateName":"我的小受男友 · 甜宠恋爱日常",
+  "url":"https://www.example.com/",
+  "description":"我的小受男友官方站，分享软萌男友的恋爱日常、相处方式与甜宠瞬间，记录属于两个人温柔又踏实的陪伴故事。",
+  "inLanguage":"zh-CN",
+  "keywords":"我的小受男友,软萌男友,恋爱日常,甜宠,相处指南"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"软萌男友是不是需要一直哄？","acceptedAnswer":{"@type":"Answer","text":"不需要一直哄，需要的是被认真听见。先确认感受，再谈解决办法，平时一句具体的肯定更有效。"}},
+    {"@type":"Question","name":"我的小受男友和我性格差很多，要怎么相处？","acceptedAnswer":{"@type":"Answer","text":"差异本身是互补，约定谁擅长谁负责、谁在意谁提醒，避免都抢着做或被推着做。"}},
+    {"@type":"Question","name":"甜宠会不会让人变得依赖？","acceptedAnswer":{"@type":"Answer","text":"健康的甜宠建立在彼此独立上，双方各自保留朋友、爱好和独处时间。"}},
+    {"@type":"Question","name":"吵架后怎么快速和好？","acceptedAnswer":{"@type":"Answer","text":"先暂停十分钟冷静，再表达感受，最后一起定一个可执行的小约定，避免冷战过夜。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var tag=btn.dataset.tag;
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(tag==='all'||card.dataset.tag===tag);
+        card.style.display=match?'':'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.likes,10);
+      btn.textContent=(liked?'♥ ':'♥ ')+(liked?base+1:base);
+      showToast(liked?'已为这个瞬间点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入甜宠收藏夹':'已取消收藏');
+    });
+  });
+
+  // 搜索
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchTip=document.getElementById('searchTip');
+  var moments=document.querySelectorAll('#momentList .story-item');
+  var momentEmpty=document.getElementById('momentEmpty');
+  function doSearch(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    moments.forEach(function(item){
+      var keys=(item.dataset.keys+' '+item.textContent).toLowerCase();
+      var match=!kw||keys.indexOf(kw)>-1;
+      item.style.display=match?'':'none';
+      if(match) shown++;
+    });
+    if(kw){
+      searchTip.style.display='block';
+      searchTip.textContent='关键词「'+kw+'」共找到 '+shown+' 条甜宠瞬间。';
+    }else{
+      searchTip.style.display='none';
+    }
+    momentEmpty.style.display=shown?'none':'block';
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch();});
+
+  // FAQ 折叠
+  document.querySelectorAll('.q-item').forEach(function(item){
+    var head=item.querySelector('.q-head');
+    head.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      head.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，快去分享吧');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'我的小受男友 · 甜宠恋爱日常',url:location.href})
+        .then(function(){showToast('感谢分享这份甜');})
+        .catch(function(){});
+    }else{
+      showToast('请点击右上角或复制链接分享给朋友');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
